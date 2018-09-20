@@ -1,1 +1,1 @@
-Welcome to the indigo wiki!
+Thanks for finding me... More information about to follow, please be patient
