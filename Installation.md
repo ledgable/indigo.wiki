@@ -10,7 +10,7 @@ Update APT and associated packages
 
 Install dependancies for service requirements
 
-If installing under Ubuntu18
+If installing under Ubuntu 18.x
 
 You will probably need to edit the package information (if a new install)
 
