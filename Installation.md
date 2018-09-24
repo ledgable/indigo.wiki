@@ -49,6 +49,20 @@ The installation of m2crypto might result in the raise on an warning regarding s
 
 `pip3 install service_identity --force --upgrade`
 
+## Windows
+
+Update pip to use the latest version of the codebase
+
+`python -m pip install --upgrade pip`
+
+As a prerequisite, you require the Visual Studio tools from Microsoft as an application (cl.exe) is required to install the base requirements)
+
+Goto http://landinghub.visualstudio.com/visual-cpp-build-tools to download the tools required
+
+Then
+
+`pip3 install Pillow pytz pyopenssl pymysql pysocks twilio twisted[windows_platform] gitdb gitpython image pyasn1 netifaces netaddr certifi numpy olefile typing web3 requests[security] service-identity`
+
 ## MacOS
 
 `pip3 install --upgrade pip`
