@@ -57,7 +57,7 @@ Update pip to use the latest version of the codebase
 
 As a prerequisite, you require the Visual Studio tools from Microsoft as an application (cl.exe) is required to install the base requirements)
 
-Goto http://landinghub.visualstudio.com/visual-cpp-build-tools to download the tools required
+Goto http://www.visualstudio.com/visual-cpp-build-tools to download the tools required
 
 Then
 
