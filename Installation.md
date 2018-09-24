@@ -51,17 +51,27 @@ The installation of m2crypto might result in the raise on an warning regarding s
 
 ## Windows
 
-Update pip to use the latest version of the codebase
-
-`python -m pip install --upgrade pip`
-
 As a prerequisite, you require the Visual Studio tools from Microsoft as an application (cl.exe) is required to install the base requirements)
 
 Goto http://www.visualstudio.com/visual-cpp-build-tools to download the tools required
 
 Then
 
+Run the 'Developer Command Prompt for Visual Studio' in Administration mode - This is done by right clicking on the icon and then more -> run as admin
+
+Then
+
+Update pip to use the latest version of the codebase
+
+`python -m pip install --upgrade pip`
+
+Then install the dependancies
+
 `pip3 install Pillow pytz pyopenssl pymysql pysocks twilio twisted[windows_platform] gitdb gitpython image pyasn1 netifaces netaddr certifi numpy olefile typing web3 requests[security] service-identity`
+
+Then install m2Crypt
+
+`pip3 install git+https://gitlab.com/m2crypto/m2crypto.git`
 
 ## MacOS
 
