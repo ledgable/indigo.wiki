@@ -4,9 +4,13 @@ starting a datanode is via
 
 `python3 srv.py -m node -d <deviceid> -p <pincode> -o 80 --debug`
 
+Removing the --debug will suppress output - Additionally you can serve multiple ports (like 80,443 or 80,8080) - Note that ports other than 80 or 8080 will expect an ssl certificate (located in the path www\default\certs) named cert.pem
+
 This will run the service and provide a web server instance on port 80
 
 After you do this, you will see the service connect to the configuration server (indexer.ledgable.com) and the chain information will be downloaded (for any associated chains).
+
+Using a web browser, navigate to http://127.0.0.1
 
 ## Writing data to the chain
 
