@@ -1,0 +1,37 @@
+# Using a Datanode
+
+starting a datanode is via 
+
+`python3 srv.py -m node -d <deviceid> -p <pincode> -o 80 --debug`
+
+This will run the service and provide a web server instance on port 80
+
+After you do this, you will see the service connect to the configuration server (indexer.ledgable.com) and the chain information will be downloaded (for any associated chains).
+
+## Writing data to the chain
+
+Create a file (called testdata.json) observing JSON formatting
+
+Using curl, to write the data to the chain,
+
+`curl -v -X POST http://127.0.0.1/api/<chainid> --data "@testdata.json"`
+
+For developer reference see file www\default\controllers\DataNodeController.py:68
+
+## Get Data from the chain
+
+To get the last 10 transactions in the chain,
+
+Using curl,
+
+`curl -v -X GET http://127.0.0.1/api/<chainid>/last/10`
+
+For developer reference see file www\default\controllers\DataNodeController.py:38
+
+## Get all hashes of the blocks in the chain
+
+Using curl,
+
+`curl -v -X GET http://127.0.0.1/api/<chainid>/hashes`
+
+For developer reference see file www\default\controllers\DataNodeController.py:29
