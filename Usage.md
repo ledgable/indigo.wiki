@@ -32,6 +32,16 @@ Using curl,
 
 For developer reference see file www\default\controllers\DataNodeController.py:38
 
+## Get Data In Block
+
+To get the data in the first block (example 00000000000) from the chain,
+
+Using curl,
+
+`curl -v -X GET http://127.0.0.1/api/<chainid>/transactions/hash/00000000000`
+
+For developer reference see file www\default\controllers\DataNodeController.py:38
+
 ## Get all hashes of the blocks in the chain
 
 Using curl,
