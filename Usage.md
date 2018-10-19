@@ -32,7 +32,7 @@ Using curl,
 
 For developer reference see file www\default\controllers\DataNodeController.py:38
 
-## Get data In Block
+## Get data in block
 
 To get the data in the first block (example 00000000000) from the chain,
 
