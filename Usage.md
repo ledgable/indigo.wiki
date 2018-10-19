@@ -28,7 +28,7 @@ To get the last 10 transactions in the chain,
 
 Using curl,
 
-`curl -v -X GET http://127.0.0.1/api/<chainid>/last/10`
+`curl -v -X GET http://127.0.0.1/api/<chainid>/transactions/last/10`
 
 For developer reference see file www\default\controllers\DataNodeController.py:38
 
