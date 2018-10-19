@@ -22,7 +22,7 @@ Using curl, to write the data to the chain,
 
 For developer reference see file www\default\controllers\DataNodeController.py:68
 
-## Get Data from the chain
+## Get data from the chain
 
 To get the last 10 transactions in the chain,
 
@@ -32,7 +32,7 @@ Using curl,
 
 For developer reference see file www\default\controllers\DataNodeController.py:38
 
-## Get Data In Block
+## Get data In Block
 
 To get the data in the first block (example 00000000000) from the chain,
 
