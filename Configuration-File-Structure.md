@@ -1,6 +1,6 @@
 # Configurations
 
-All configuration are stored in the __data/<deviceid>/config directory
+All configuration are stored in the `__data/<deviceid>/config` directory
 
 There is one file for each chain (in JSON format)
 
