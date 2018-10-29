@@ -26,7 +26,6 @@ apt update
 
 `apt-get install build-essential libssl-dev libffi-dev python3-dev libjpeg-dev libfreetype6 libfreetype6-dev zlib1g-dev python3-pip git python-netifaces swig`
 
-
 Update Python3 to the latest version
 
 `apt-get upgrade python3`
@@ -34,6 +33,8 @@ Update Python3 to the latest version
 Update PIP3 (Python Package Installer)
 
 `pip3 install --upgrade pip`
+
+### Install python dependancies
 
 Install Python dependancies for the service
 
