@@ -22,7 +22,7 @@ add-apt-repository restricted
 apt update
 `
 
-Then
+### Install dependancies
 
 `apt-get install build-essential libssl-dev libffi-dev python3-dev libjpeg-dev libfreetype6 libfreetype6-dev zlib1g-dev python3-pip git python-netifaces swig`
 
