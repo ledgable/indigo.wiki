@@ -12,17 +12,15 @@ Install dependancies for service requirements
 
 If installing under Ubuntu 18.x
 
-You will probably need to edit the package information (if a new install)
+### Extend Ubuntu repositories when using Ubuntu 18.04.1 LTS
 
-`sudo nano /etc/apt/sources.list`
+Starting with .1-release Ubuntu 18.04.1 LTS (not 18.04), Canonical has removed the multiverse, universe and restricted repository from the sources.list file in /etc/apt/. It is now necessary to add those repositories, otherwise the installation of the following dependencies will fail. Simply run the following commands:
 
-Edit the file to include the word "universe" such that you see the following
-
-`deb http://archive.ubuntu.com/ubuntu bionic main universe`
-
-`deb http://archive.ubuntu.com/ubuntu bionic-security main universe`
-
-`deb http://archive.ubuntu.com/ubuntu bionic-updates main universe`
+`
+add-apt-repository multiverse
+add-apt-repository restricted
+apt update
+`
 
 Then
 
